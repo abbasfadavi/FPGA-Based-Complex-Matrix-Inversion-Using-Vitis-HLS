@@ -20,11 +20,7 @@ The implementation supports different matrix dimensions and uses complex single-
 
 ## Implementation
 
-The input matrix is augmented with an identity matrix:
 
-\[
-[A \mid I]
-\]
 
 The Gauss–Jordan algorithm performs pivot normalization and row elimination to transform the left-hand side into an identity matrix. The right-hand side then contains the inverse of the original matrix.
 
